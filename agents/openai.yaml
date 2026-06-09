@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Architecture Documenter"
+  short_description: "Generate evidence-based Markdown architecture docs for Python and Bash repositories"
+  default_prompt: "Generate a project architecture document for this repository. Use docs/architecture/PROJECT_ARCHITECTURE.md unless I specify another path."
